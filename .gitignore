@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+dataset/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+venv/
+*.h5
+.env
